@@ -15,13 +15,6 @@ npm install
 Then start one or more of the available integrations:<br/>
 (eg. `node main.js facebook slack skype testing` after configuring to start them all)
 
-### Integrations
-Integrations are chat platforms that Kassy integrates into. The currently available preinstalled ones are:
-- [Facebook Integration](./../blob/master/doc/integrations/Facebook.md)
-- [Slack Integration](./../blob/master/doc/integrations/Slack.md)
-- [Skype Integration](./../blob/master/doc/integrations/Skype.md)
-- [Testing Mode](./../blob/master/doc/integrations/Testing.md)
-
 ### Documentation
 - [Usage Example/Overview](https://github.com/mrkno/Kassy/issues/77#issuecomment-181676118)
 - [Creating Modules](./../blob/master/doc/ModuleCreation.md)
