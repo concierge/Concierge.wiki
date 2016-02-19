@@ -17,24 +17,24 @@ Then start one or more of the available integrations:<br/>
 
 ### Integrations
 Integrations are chat platforms that Kassy integrates into. The currently available preinstalled ones are:
-- [Facebook Integration](./../../blob/master/doc/integrations/Facebook.md)
-- [Slack Integration](./../../blob/master/doc/integrations/Slack.md)
-- [Skype Integration](./../../blob/master/doc/integrations/Skype.md)
-- [Testing Mode](./../../blob/master/doc/integrations/Testing.md)
+- [Facebook Integration](./../blob/master/doc/integrations/Facebook.md)
+- [Slack Integration](./../blob/master/doc/integrations/Slack.md)
+- [Skype Integration](./../blob/master/doc/integrations/Skype.md)
+- [Testing Mode](./../blob/master/doc/integrations/Testing.md)
 
 ### Documentation
 - [Usage Example/Overview](https://github.com/mrkno/Kassy/issues/77#issuecomment-181676118)
-- [Creating Modules](./../../blob/master/doc/ModuleCreation.md)
+- [Creating Modules](./../blob/master/doc/ModuleCreation.md)
 - [Ideas for Modules](https://github.com/mrkno/Kassy/wiki/Ideas-for-Modules)
-- [Special Commands](./../../blob/master/doc/SpecialCommands.md)
+- [Special Commands](./../blob/master/doc/SpecialCommands.md)
 - Integrations
-	- [Creating Integrations](./../../blob/master/doc/IntegrationCreation.md)
+	- [Creating Integrations](./../blob/master/doc/IntegrationCreation.md)
 	- Existing Integrations
-		- [Facebook Integration](./../../blob/master/doc/integrations/Facebook.md)
-		- [Slack Integration](./../../blob/master/doc/integrations/Slack.md)
-		- [Skype Integration](./../../blob/master/doc/integrations/Skype.md)
-		- [Testing Mode](./../../blob/master/doc/integrations/Testing.md)
-- [Debugging and Logging](./../../blob/master/doc/DebuggingAndLogging.md)
+		- [Facebook Integration](./../blob/master/doc/integrations/Facebook.md)
+		- [Slack Integration](./../blob/master/doc/integrations/Slack.md)
+		- [Skype Integration](./../blob/master/doc/integrations/Skype.md)
+		- [Testing Mode](./../blob/master/doc/integrations/Testing.md)
+- [Debugging and Logging](./../blob/master/doc/DebuggingAndLogging.md)
 
 ## Disclaimer
 HERE BE DRAGONS!
