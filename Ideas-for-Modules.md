@@ -1,5 +1,5 @@
-- !youtube "search the youtubes"
-- !sound "slack specific using this lib https://github.com/caseyfw/slack-sounds would require porting to nodejs"
-- !todo list "keeps a list of things to do" [Currently WIP at [TodoList](https://github.com/ParasDPain/TodoList-KPM)]
-- !google "search google" - slightly duplicated by !kpm install mrkno/KPM_LMGTFY
-- !wolfram "Queries the Wolfram Alpha knowledge engine"
+- **youtube** - Search the Youtube
+- **sound** - Slack specific using the lib [Slack Sounds](https://github.com/caseyfw/slack-sounds) (would require porting to nodejs)
+- **todo list**  - Keeps a list of things to do [Currently WIP at [TodoList](https://github.com/ParasDPain/TodoList-KPM)]
+- **google**  - Search google (slightly duplicated by the module [LMGTFY](https://github.com/mrkno/KPM_LMGTFY)
+- **wolfram**  - Queries the Wolfram Alpha knowledge engine
