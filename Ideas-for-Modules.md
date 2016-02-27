@@ -3,3 +3,4 @@
 - **todo list**  - Keeps a list of things to do [Currently WIP at [TodoList](https://github.com/ParasDPain/TodoList-KPM)]
 - **google**  - Search google (slightly duplicated by the module [LMGTFY](https://github.com/mrkno/KPM_LMGTFY)
 - **wolfram**  - Queries the Wolfram Alpha knowledge engine
+- **grammar**  - Grammar nazi replies with fixed grammar. (Optional: replies to all messages regardless of the commandPrefix, just to fix the grammar)
