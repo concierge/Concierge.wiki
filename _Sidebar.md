@@ -1,6 +1,7 @@
 - [Usage Example/Overview](https://github.com/mrkno/Kassy/issues/77#issuecomment-181676118)
 - [Creating Modules](./../blob/master/doc/ModuleCreation.md)
 - [Ideas for Modules](https://github.com/mrkno/Kassy/wiki/Ideas-for-Modules)
+- [KPM Module List](https://github.com/mrkno/Kassy/wiki/KPM-Table)
 - [Special Commands](./../blob/master/doc/SpecialCommands.md)
 - Integrations
 	- [Creating Integrations](./../blob/master/doc/IntegrationCreation.md)
