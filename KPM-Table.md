@@ -19,3 +19,4 @@ Note:
 |emoji-translate|https://github.com/Awarua-/emoji-translate-kpm.git|
 |eclipse|https://github.com/Awarua-/eclipseKPM.git|
 |todolist|https://github.com/ParasDPain/TodoList-KPM.git|
+|whois|https://github.com/boginw/KassyWhois|
