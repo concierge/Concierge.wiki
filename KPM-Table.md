@@ -8,6 +8,7 @@ Once added to the table below, items can be installed using `kpm install <Instal
 Note:
 - it can take up to an hour for additions to this table to work inside kassy
 - `kpm` scrapes the table below, so if you change the format, <b>YOU</b> have to fix `kpm`
+- modules not in this table can still be installed using `kpm install <gitRepo>` and `kpm install <scriptFile>`
 
 ***
 
