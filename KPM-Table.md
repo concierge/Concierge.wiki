@@ -28,3 +28,8 @@ Note:
 |thesimpsons|https://github.com/hubot-scripts/hubot-thesimpsons.git|
 |fliptable|https://github.com/hubot-scripts/hubot-fliptable.git|
 |explainshell|https://github.com/hubot-scripts/hubot-explainshell.git|
+|shipit|https://github.com/hubot-scripts/hubot-shipit.git|
+|calculator|https://github.com/hubot-scripts/hubot-calculator.git|
+|devops-reactions|https://github.com/hubot-scripts/hubot-devops-reactions.git|
+|soon|https://github.com/hubot-scripts/hubot-soon.git|
+|bikeshed|https://github.com/hubot-scripts/hubot-bikeshed.git|
