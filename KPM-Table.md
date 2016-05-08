@@ -21,3 +21,10 @@ Note:
 |todolist|https://github.com/ParasDPain/TodoList-KPM.git|
 |whois|https://github.com/boginw/KassyWhois.git|
 |humming|https://github.com/ParasDPain/HummingBird-Search-KPM-.git|
+|victory|https://github.com/hubot-scripts/hubot-victory.git|
+|xkcd|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/xkcd.coffee|
+|thank-you|https://github.com/hubot-scripts/hubot-thank-you.git|
+|business-cat|https://github.com/hubot-scripts/hubot-business-cat.git|
+|thesimpsons|https://github.com/hubot-scripts/hubot-thesimpsons.git|
+|fliptable|https://github.com/hubot-scripts/hubot-fliptable.git|
+|explainshell|https://github.com/hubot-scripts/hubot-explainshell.git|
