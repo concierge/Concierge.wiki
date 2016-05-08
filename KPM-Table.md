@@ -33,3 +33,4 @@ Note:
 |devops-reactions|https://github.com/hubot-scripts/hubot-devops-reactions.git|
 |soon|https://github.com/hubot-scripts/hubot-soon.git|
 |bikeshed|https://github.com/hubot-scripts/hubot-bikeshed.git|
+|reaction|https://github.com/hubot-scripts/hubot-reaction.git|
