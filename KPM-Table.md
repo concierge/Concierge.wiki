@@ -14,6 +14,28 @@ Note:
 
 |Install Name|Git URL|
 |---|---|
+|8ball|https://github.com/concierge/8ball.git|
+|anim|https://github.com/concierge/anim.git|
+|assocfile|https://github.com/concierge/assocfile.git|
+|associate|https://github.com/concierge/associate.git|
+|currency|https://github.com/concierge/currency.git|
+|fawlty|https://github.com/concierge/fawlty.git|
+|giphy|https://github.com/concierge/giphy.git|
+|idea|https://github.com/concierge/idea.git|
+|insult|https://github.com/concierge/insult.git|
+|joke|https://github.com/concierge/joke.git|
+|karma|https://github.com/concierge/karma.git|
+|lithp|https://github.com/concierge/lithp.git|
+|pickup|https://github.com/concierge/pickup.git|
+|pirate|https://github.com/concierge/pirate.git|
+|profound|https://github.com/concierge/profound.git|
+|programmer|https://github.com/concierge/programmer.git|
+|quote|https://github.com/concierge/quote.git|
+|runbot|https://github.com/concierge/runbot.git|
+|slap|https://github.com/concierge/slap.git|
+|tictactoe|https://github.com/concierge/tictactoe.git|
+|vampire|https://github.com/concierge/vampire.git|
+|vote|https://github.com/concierge/vote.git|
 |lmgtfy|https://github.com/mrkno/KPM_LMGTFY.git|
 |hellokassy|https://github.com/mrkno/HelloKassy.git|
 |urban|https://github.com/4-Eyes/urban-dictionary-kpm.git|
