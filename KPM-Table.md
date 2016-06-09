@@ -58,3 +58,5 @@ Note:
 |soon|https://github.com/hubot-scripts/hubot-soon.git|
 |bikeshed|https://github.com/hubot-scripts/hubot-bikeshed.git|
 |reaction|https://github.com/hubot-scripts/hubot-reaction.git|
+|principles|https://raw.githubusercontent.com/hubot-scripts/hubot-principles/master/src/principles.coffee|
+|fliptable|https://raw.githubusercontent.com/hubot-scripts/hubot-fliptable/master/src/fliptable.coffee|
