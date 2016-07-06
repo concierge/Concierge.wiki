@@ -15,6 +15,10 @@ Note:
 
 |Install Name|Git URL|
 |---|---|
+|admin|https://github.com/concierge/admin.git|
+|disable|https://github.com/concierge/disable.git|
+|issue|https://github.com/concierge/issue.git|
+|uptime|https://github.com/concierge/uptime.git|
 |8ball|https://github.com/concierge/8ball.git|
 |anim|https://github.com/concierge/anim.git|
 |assocfile|https://github.com/concierge/assocfile.git|
