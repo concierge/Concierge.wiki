@@ -15,10 +15,17 @@ Note:
 
 |Install Name|Git URL|
 |---|---|
+|kpm|https://github.com/concierge/kpm.git|
 |admin|https://github.com/concierge/admin.git|
+|creator|https://github.com/concierge/creator.git|
+|help|https://github.com/concierge/help.git|
 |disable|https://github.com/concierge/disable.git|
 |issue|https://github.com/concierge/issue.git|
+|ping|https://github.com/concierge/ping.git|
 |uptime|https://github.com/concierge/uptime.git|
+|update|https://github.com/concierge/update.git|
+|shutdown|https://github.com/concierge/shutdown.git|
+|restart|https://github.com/concierge/restart.git|
 |8ball|https://github.com/concierge/8ball.git|
 |anim|https://github.com/concierge/anim.git|
 |assocfile|https://github.com/concierge/assocfile.git|
@@ -64,3 +71,4 @@ Note:
 |reaction|https://github.com/hubot-scripts/hubot-reaction.git|
 |principles|https://raw.githubusercontent.com/hubot-scripts/hubot-principles/master/src/principles.coffee|
 |fliptable|https://raw.githubusercontent.com/hubot-scripts/hubot-fliptable/master/src/fliptable.coffee|
+|lolphp|https://github.com/concierge/lolphp.git|
