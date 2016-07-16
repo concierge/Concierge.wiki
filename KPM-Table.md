@@ -10,6 +10,7 @@ Note:
 - `kpm` scrapes the table below, so if you change the format, <b>YOU</b> have to fix `kpm`
 - modules not in this table can still be installed using `kpm install <gitRepo>` and `kpm install <scriptFile>`
 - it is suggested that the http(s) git url is used as this prevents the user being prompted for a password from their ssh key
+- yes, `kpm` itself is a `kpm` module... make sure you know what you are doing before uninstalling it
 
 ***
 
