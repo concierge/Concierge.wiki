@@ -11,3 +11,4 @@
 		- [Skype Integration](./../blob/master/doc/integrations/Skype.md)
 		- [Testing Mode](./../blob/master/doc/integrations/Testing.md)
 - [Debugging and Logging](./../blob/master/doc/DebuggingAndLogging.md)
+- [Contributing](./../blob/master/doc/Contributing.md)
