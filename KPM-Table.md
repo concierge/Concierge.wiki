@@ -73,3 +73,4 @@ Note:
 |principles|https://raw.githubusercontent.com/hubot-scripts/hubot-principles/master/src/principles.coffee|
 |fliptable|https://raw.githubusercontent.com/hubot-scripts/hubot-fliptable/master/src/fliptable.coffee|
 |lolphp|https://github.com/concierge/lolphp.git|
+|darts|https://github.com/hubot-scripts/hubot-darts.git|
