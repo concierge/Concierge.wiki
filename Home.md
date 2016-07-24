@@ -1,5 +1,5 @@
 # Welcome to the Concierge wiki!
-(Karma + Sassy) * (Facebook + Slack + Skype + Hipchat + Telegram) = Concierge
+(Karma + Sassy) * (Facebook + Slack + Skype + Hipchat + Telegram + Discord) = Concierge
 
 <i>It does **way** more than this now...</i>
 
@@ -31,6 +31,7 @@ Then start one or more of the available integrations:<br/>
 		- [Skype Integration](./../blob/master/doc/integrations/Skype.md)
 		- [Telegram Integration](./../blob/master/doc/integrations/Telegram.md)
 		- [Messenger Bots](./../blob/master/doc/integrations/Messenger.md)
+                - [Discord](./../blob/master/doc/integrations/Discord.md)
 		- [Testing Mode](./../blob/master/doc/integrations/Testing.md)
 	- [Creating Integrations](./../blob/master/doc/IntegrationCreation.md)
 - [**CLI Arguments**, Debugging and Logging](./../blob/master/doc/DebuggingAndLogging.md)
