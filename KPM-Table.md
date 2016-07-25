@@ -54,7 +54,6 @@ Note:
 |urban|https://github.com/4-Eyes/urban-dictionary-kpm.git|
 |emoji-translate|https://github.com/Awarua-/emoji-translate-kpm.git|
 |eclipse|https://github.com/Awarua-/eclipseKPM.git|
-|todolist|https://github.com/ParasDPain/TodoList-KPM.git|
 |whois|https://github.com/boginw/KassyWhois.git|
 |humming|https://github.com/ParasDPain/HummingBird-Search-KPM-.git|
 |victory|https://github.com/hubot-scripts/hubot-victory.git|
