@@ -101,3 +101,5 @@ Note:
 |fired|https://github.com/trvra/hubot-fired.git|
 |has-no-idea|https://github.com/okize/hubot-has-no-idea.git|
 |principles|https://github.com/hubot-scripts/hubot-principles.git|
+|grumpycat|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/grumpycat.coffee|
+|ambush|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/ambush.coffee|
