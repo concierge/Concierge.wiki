@@ -27,6 +27,7 @@ Note:
 |update|https://github.com/concierge/update.git|
 |shutdown|https://github.com/concierge/shutdown.git|
 |restart|https://github.com/concierge/restart.git|
+|auto_restart|https://github.com/concierge/auto_restart|
 |8ball|https://github.com/concierge/8ball.git|
 |anim|https://github.com/concierge/anim.git|
 |assocfile|https://github.com/concierge/assocfile.git|
