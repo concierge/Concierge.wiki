@@ -4,3 +4,4 @@
 - **google**  - Search google (slightly duplicated by the module [LMGTFY](https://github.com/mrkno/KPM_LMGTFY)
 - **wolfram**  - Queries the Wolfram Alpha knowledge engine
 - **grammar**  - Grammar nazi replies with fixed grammar. (Optional: replies to all messages regardless of the commandPrefix, just to fix the grammar)
+- **votekick**  - Temporarily kicks an unruly user based on a vote, great for group chats
