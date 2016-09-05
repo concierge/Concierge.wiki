@@ -104,3 +104,4 @@ Note:
 |grumpycat|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/grumpycat.coffee|
 |ambush|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/ambush.coffee|
 |grumpycat|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/grumpycat.coffee|
+|movies|https://github.com/4-Eyes/movies-kpm.git|
