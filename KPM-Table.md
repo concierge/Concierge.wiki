@@ -105,3 +105,4 @@ Note:
 |ambush|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/ambush.coffee|
 |grumpycat|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/grumpycat.coffee|
 |movies|https://github.com/4-Eyes/movies-kpm.git|
+|acronyms|https://github.com/concierge/acronyms.git|
