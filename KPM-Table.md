@@ -51,7 +51,7 @@ Note:
 |vampire|https://github.com/concierge/vampire.git|
 |vote|https://github.com/concierge/vote.git|
 |lmgtfy|https://github.com/mrkno/KPM_LMGTFY.git|
-|helloworld|https://github.com/concierge/HelloConcierge.git|
+|helloconcierge|https://github.com/concierge/HelloConcierge.git|
 |urban|https://github.com/4-Eyes/urban-dictionary-kpm.git|
 |emoji-translate|https://github.com/Awarua-/emoji-translate-kpm.git|
 |eclipse|https://github.com/Awarua-/eclipseKPM.git|
