@@ -107,3 +107,12 @@ Note:
 |movies|https://github.com/4-Eyes/movies-kpm.git|
 |acronyms|https://github.com/concierge/acronyms.git|
 |subscribe|https://github.com/concierge/subscribe.git|
+|discord|https://github.com/concierge/discord.git|
+|facebook|https://github.com/concierge/facebook.git|
+|grunt|https://github.com/concierge/grunt.git|
+|messenger|https://github.com/concierge/messenger.git|
+|msbot|https://github.com/concierge/msbot.git|
+|skype|https://github.com/concierge/skype.git|
+|slack|https://github.com/concierge/slack.git|
+|telegram|https://github.com/concierge/telegram.git|
+|test|https://github.com/concierge/test.git|
