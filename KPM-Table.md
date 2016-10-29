@@ -116,3 +116,4 @@ Note:
 |slack|https://github.com/concierge/slack.git|
 |telegram|https://github.com/concierge/telegram.git|
 |test|https://github.com/concierge/test.git|
+|say-hi|https://github.com/concierge/say-hi|
