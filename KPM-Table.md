@@ -117,3 +117,4 @@ Note:
 |whois|https://github.com/boginw/KassyWhois.git|
 |xkcd|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/xkcd.coffee|
 |yoda-quotes|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/yoda-quotes.coffee|
+|hipchat|https://github.com/concierge/hipchat.git|
