@@ -64,6 +64,7 @@ Note:
 |humming|https://github.com/ParasDPain/HummingBird-Search-KPM-.git|
 |idea|https://github.com/concierge/idea.git|
 |insult|https://github.com/concierge/insult.git|
+|irc|https://github.com/concierge/irc.git|
 |issue|https://github.com/concierge/issue.git|
 |joke|https://github.com/concierge/joke.git|
 |karma|https://github.com/concierge/karma.git|
