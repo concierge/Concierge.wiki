@@ -1,23 +1,3 @@
-- [Creating Modules](./../blob/master/doc/ModuleCreation.md)
-	- [Module Methods](./../blob/master/doc/api/Module.md)
-	- [API Object](./../blob/master/doc/api/Api.md)
-	- [Event Object](./../blob/master/doc/api/Event.md)
-	- [kassy.json](./../blob/master/doc/api/Kassy.json.md)
-	- [Translations](./../blob/master/doc/api/Translation.md)
-- [KPM Modules Table](https://github.com/concierge/Concierge/wiki/KPM-Table)
-- [Default Commands](./../blob/master/doc/DefaultCommands.md)
-- [Usage Example/Overview](https://github.com/concierge/Concierge/issues/77#issuecomment-181676118)
-- Integrations (Integrations are chat platforms that Concierge integrates into)
-	- Existing Integrations. *Look here for documentation on how to set them up.*
-		- [Facebook Integration](./../blob/master/doc/integrations/Facebook.md)
-		- [Slack Integration](./../blob/master/doc/integrations/Slack.md)
-		- [Discord Integration](./../blob/master/doc/integrations/Discord.md)
-		- [Skype Integration](./../blob/master/doc/integrations/Skype.md)
-		- [Telegram Integration](./../blob/master/doc/integrations/Telegram.md)
-		- [Messenger Bots](./../blob/master/doc/integrations/Messenger.md)
-		- [Testing Mode](./../blob/master/doc/integrations/Testing.md)
-	- [Creating Integrations](./../blob/master/doc/IntegrationCreation.md)
-		- [Integration Methods](./../blob/master/doc/api/Integration.md)
-- [**CLI Arguments**, Debugging and Logging](./../blob/master/doc/DebuggingAndLogging.md)
-- [Docker](./../blob/master/doc/Docker.md)
-- [Contributing](./../blob/master/doc/Contributing.md)
+- [Documentation](https://github.com/concierge/Concierge#documentation).
+- [KPM Table](https://github.com/concierge/Concierge/wiki/KPM-Table).
+- [Module Ideas](https://github.com/concierge/Concierge/wiki/Ideas-for-Modules).
