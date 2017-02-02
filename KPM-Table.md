@@ -120,3 +120,4 @@ Note:
 |yoda-quotes|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/yoda-quotes.coffee|
 |hipchat|https://github.com/concierge/hipchat.git|
 |config|https://github.com/concierge/config.git|
+|excellent|https://github.com/concierge/excellent.git|
