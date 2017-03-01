@@ -121,3 +121,4 @@ Note:
 |hipchat|https://github.com/concierge/hipchat.git|
 |config|https://github.com/concierge/config.git|
 |excellent|https://github.com/concierge/excellent.git|
+|ssh|https://github.com/concierge/ssh.git|
