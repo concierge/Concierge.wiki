@@ -72,6 +72,7 @@ Note:
 |lithp|https://github.com/concierge/lithp.git|
 |lmgtfy|https://github.com/mrkno/KPM_LMGTFY.git|
 |lolphp|https://github.com/concierge/lolphp.git|
+|markov|https://github.com/fallaciousreasoning/markov.git|
 |maps|https://github.com/gkoo/hubot-maps.git|
 |messenger|https://github.com/concierge/messenger.git|
 |motivate|https://github.com/hubot-scripts/hubot-motivate.git|
