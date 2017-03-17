@@ -123,3 +123,4 @@ Note:
 |config|https://github.com/concierge/config.git|
 |excellent|https://github.com/concierge/excellent.git|
 |ssh|https://github.com/concierge/ssh.git|
+|boss|https://github.com/concierge/boss.git|
