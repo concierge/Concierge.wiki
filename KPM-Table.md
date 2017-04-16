@@ -125,3 +125,4 @@ Note:
 |ssh|https://github.com/concierge/ssh.git|
 |boss|https://github.com/concierge/boss.git|
 |pester|https://github.com/concierge/pester.git|
+|postgresql|https://github.com/concierge/postgresql.git|
