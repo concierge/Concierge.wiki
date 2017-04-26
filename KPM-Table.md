@@ -126,4 +126,5 @@ Note:
 |boss|https://github.com/concierge/boss.git|
 |pester|https://github.com/concierge/pester.git|
 |postgresql|https://github.com/concierge/postgresql.git|
-|greetings|https://github.com/concierge/greetingsNeutraliser.git|
+|greetings-neutraliser|https://github.com/concierge/greetingsNeutraliser.git|
+|no-americano|https://github.com/concierge/no-americano.git|
