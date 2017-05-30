@@ -5,6 +5,7 @@ On the first install of Concierge, the following modules are installed (if git i
 |Name|Git URL|Description|
 |----|-------|-----------|
 |boss|https://github.com/concierge/boss.git|A web-based admin control panel for Concierge.|
+|config|https://github.com/concierge/config.git|Persistant configuration for Concierge.|
 |creator|https://github.com/concierge/creator.git|Displays information about the creators of Concierge.|
 |help|https://github.com/concierge/help.git|Displays module help.|
 |kpm|https://github.com/concierge/kpm.git|Package Manager, assists with the installing and managing of packages.|
