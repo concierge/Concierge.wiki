@@ -19,9 +19,10 @@ On the first install of Concierge, the following modules are installed (if git i
 Additional modules can be installed into the modules directory. Refer to the KPM table for named modules.
 
 #### Custom Defaults
-Custom defaults can be specified by one of five approaches (in order of precedence):
+Custom defaults can be specified by one of six approaches (in order of precedence):
 
-1. Create a file called `defaults.json` in the Concierge root directory. This file should have the following format (git URL, name):
+1. Set the environment variable `CONCIERGE_DEFAULTS_REPO` to a custom first-run git repository.
+2. Create a file called `defaults.json` in the Concierge root directory. This file should have the following format (git URL, name):
 ```json
 [
     ["https://github.com/concierge/creator.git", "creator"],
@@ -35,7 +36,7 @@ Custom defaults can be specified by one of five approaches (in order of preceden
 ]
 ```
 
-2. Add the same structure as `defaults.json` into the system configuration file under `defaults.list`. E.g.:
+3. Add the same structure as `defaults.json` into the system configuration file under `defaults.list`. E.g.:
 ```json
 {
     "defaults": {
@@ -46,9 +47,9 @@ Custom defaults can be specified by one of five approaches (in order of preceden
 }
 ```
 
-3. Add the same structure as `defaults.json` into the `first-run` module configuration file under `list`.
-4. Add the same structure as `defaults.json` to an environment variable called `CONCIERGE_DEFAULTS`.
-5. Set any of the following to the url of a new table (like the one on this page) from which to look up defaults:
+4. Add the same structure as `defaults.json` into the `first-run` module configuration file under `list`.
+5. Add the same structure as `defaults.json` to an environment variable called `CONCIERGE_DEFAULTS`.
+6. Set any of the following to the url of a new table (like the one on this page) from which to look up defaults:
     - System configuration file, `defaults.url`
     - `first-run` configuration file, `url`
     - Envirionment variable, `CONCIERGE_DEFAULTS_URL`
