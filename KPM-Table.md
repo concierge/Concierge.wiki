@@ -35,6 +35,7 @@ Note:
 |commitmessage|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/commitmessage.coffee|
 |cowsay|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/cowsay.coffee|
 |creator|https://github.com/concierge/creator.git|
+|cricket|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/cricket.coffee|
 |currency|https://github.com/concierge/currency.git|
 |dance|https://github.com/jjasghar/hubot-dance.git|
 |darts|https://github.com/hubot-scripts/hubot-darts.git|
