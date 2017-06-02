@@ -6,7 +6,7 @@ This is the lookup table for KPM. You can add your KPM module here and it will i
 Once added to the table below, items can be installed using `kpm install <Install Name>`.
 
 Note:
-- it can take up to an hour for additions to this table to work inside kassy
+- it can take up to an hour for additions to this table to work inside concierge
 - `kpm` scrapes the table below, so if you change the format, <b>YOU</b> have to fix `kpm`
 - modules not in this table can still be installed using `kpm install <gitRepo>` and `kpm install <scriptFile>`
 - it is suggested that the http(s) git url is used as this prevents the user being prompted for a password from their ssh key
@@ -21,6 +21,7 @@ Note:
 |acronyms|https://github.com/concierge/acronyms.git|
 |admin|https://github.com/concierge/admin.git|
 |adult|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/adult.coffee|
+|advice|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/advice.coffee|
 |ambush|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/ambush.coffee|
 |anim|https://github.com/concierge/anim.git|
 |applause|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/applause.coffee|
@@ -51,11 +52,9 @@ Note:
 |fawlty|https://github.com/concierge/fawlty.git|
 |figlet|https://github.com/mnpk/hubot-figlet.git|
 |fired|https://github.com/trvra/hubot-fired.git|
-|fliptable|https://github.com/hubot-scripts/hubot-fliptable.git|
 |fliptable|https://raw.githubusercontent.com/hubot-scripts/hubot-fliptable/master/src/fliptable.coffee|
 |giphy|https://github.com/concierge/giphy.git|
 |goooood|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/goooood.coffee
-|grumpycat|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/grumpycat.coffee|
 |grumpycat|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/grumpycat.coffee|
 |grunt|https://github.com/concierge/grunt.git|
 |has-no-idea|https://github.com/okize/hubot-has-no-idea.git|
@@ -82,7 +81,6 @@ Note:
 |pickup|https://github.com/concierge/pickup.git|
 |ping|https://github.com/concierge/ping.git|
 |pirate|https://github.com/concierge/pirate.git|
-|principles|https://github.com/hubot-scripts/hubot-principles.git|
 |principles|https://raw.githubusercontent.com/hubot-scripts/hubot-principles/master/src/principles.coffee|
 |profound|https://github.com/concierge/profound.git|
 |programmer|https://github.com/concierge/programmer.git|
