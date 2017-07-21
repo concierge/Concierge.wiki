@@ -128,3 +128,4 @@ Note:
 |greetings-neutraliser|https://github.com/concierge/greetingsNeutraliser.git|
 |no-americano|https://github.com/concierge/no-americano.git|
 |aoi|https://github.com/concierge/aoi.git|
+|freedar|https://github.com/concierge/freedar.git|
