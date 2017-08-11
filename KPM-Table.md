@@ -7,7 +7,7 @@ Once added to the table below, items can be installed using `kpm install <Instal
 
 Note:
 - it can take up to an hour for additions to this table to work inside concierge
-- `kpm` scrapes the table below, so if you change the format, <b>YOU</b> have to fix `kpm`
+- `kpm` scrapes the table below, so if you change the format, **YOU** have to fix `kpm`
 - modules not in this table can still be installed using `kpm install <gitRepo>` and `kpm install <scriptFile>`
 - it is suggested that the http(s) git url is used as this prevents the user being prompted for a password from their ssh key
 - yes, `kpm` itself is a `kpm` module... make sure you know what you are doing before uninstalling it
@@ -70,6 +70,7 @@ Note:
 |karma|https://github.com/concierge/karma.git|
 |kpm|https://github.com/concierge/kpm.git|
 |lithp|https://github.com/concierge/lithp.git|
+|librus|https://github.com/p0358/concierge-librus.git|
 |lmgtfy|https://github.com/mrkno/KPM_LMGTFY.git|
 |lolphp|https://github.com/concierge/lolphp.git|
 |markov|https://github.com/fallaciousreasoning/markov.git|
