@@ -62,7 +62,7 @@ Note:
 |freedar|https://github.com/concierge/freedar.git|
 |giphy|https://github.com/concierge/giphy.git|
 |goooood|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/goooood.coffee
-|greetings-neutraliser|https://github.com/concierge/greetingsNeutraliser.git|
+|greetingsNeutraliser|https://github.com/concierge/greetingsNeutraliser.git|
 |grumpycat|https://raw.githubusercontent.com/github/hubot-scripts/master/src/scripts/grumpycat.coffee|
 |grunt|https://github.com/concierge/grunt.git|
 |has-no-idea|https://github.com/okize/hubot-has-no-idea.git|
